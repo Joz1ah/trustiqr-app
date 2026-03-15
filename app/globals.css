@@ -238,3 +238,26 @@ body.dark-theme .secondary { background: #1a1a2e; color: #e0e0e0; }
 body.dark-theme h1, body.dark-theme h2, body.dark-theme h3, body.dark-theme h4 { color: #e0e0e0; }
 body.dark-theme .settings-page { background: #0f0f23; }
 body.dark-theme .settings-page h1 { background: #16213e; color: #e0e0e0; }
+
+@media (max-width: 768px) {
+  .create-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .create-navbar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .create-navbar > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    width: 100%;
+  }
+
+  .create-navbar > div button {
+    flex: 1;
+    min-width: 70px;
+  }
+}
